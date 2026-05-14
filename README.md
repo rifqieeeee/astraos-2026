@@ -8,7 +8,13 @@ The system is designed to support accessible and portable eye health screening, 
 
 ---
 
+# Project Documentation
+https://www.hackster.io/rifqiabdillah/astra-os-assessment-tool-for-rapid-ophthalmic-screening-b0d4e5
+
+---
+
 # Features
+
 
 * Offline AI Inference
 * Real-Time Cataract Screening
